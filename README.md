@@ -102,15 +102,6 @@ flowchart TD
 
 این پروژه حاصل علاقه من به الکترونیک، برنامه‌نویسی و ساخت سامانه‌های کاربردی است. امیدوارم SafeGuard در مسیر توسعه به پروژه‌ای کامل‌تر تبدیل شود و تجربه‌های بیشتری در زمینه طراحی و پیاده‌سازی سامانه‌های هوشمند به همراه داشته باشد.
 
-<div align="center">
-
-<img src="assets/mascot.png" width="150" alt="SafeGuard Mascot">
-
-<br>
-
-### SafeGuard
-
-<sub>Detect. Alert. Protect.</sub>
 
 <br><br>
 
