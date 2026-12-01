@@ -68,24 +68,15 @@ SafeGuard پروژه‌ای است که با هدف تشخیص برخی از خ�
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Divider">
 </p>
 
-## 🎬 نمایش پروژه
-
-<div align="center">
-
 ### 📷 نمونه فیزیکی SafeGuard
 
 <img width="95%" alt="نمونه فیزیکی پروژه SafeGuard" src="https://github.com/user-attachments/assets/2cbc99f7-b476-4068-a2bf-30889b3b976f">
 
 <br><br>
 
-### ⚙️ نمایش عملکرد
 
-<img src="assets/demo.gif" alt="SafeGuard Demo" width="85%">
 
 </div>
-
-> تصویر بالا نمونه فیزیکی پروژه SafeGuard را نشان می‌دهد. GIF عملکرد سیستم نیز در این بخش قرار خواهد گرفت.
-
 ---
 
 ## 🧠 نحوه عملکرد
@@ -126,35 +117,8 @@ flowchart TD
 
 ---
 
-## 📂 ساختار پروژه
-
-```text
-SafeGuard/
-├── README.md
-├── src/
-│   └── main.ino
-├── assets/
-│   ├── demo.gif
-│   ├── mascot.png
-│   └── images/
-│       ├── project.jpg
-│       └── circuit.jpg
-└── docs/
-    └── documentation.md
 ```
 
----
-
-## 🚧 برنامه توسعه
-
-- [x] ایده‌پردازی و تعریف هدف پروژه
-- [x] شروع طراحی و پیاده‌سازی
-- [ ] تکمیل بخش تشخیص زلزله
-- [ ] تکمیل بخش تشخیص آتش
-- [ ] تکمیل بخش تشخیص گاز
-- [ ] یکپارچه‌سازی بخش‌های مختلف
-- [ ] آزمایش و بررسی عملکرد
-- [ ] تهیه مستندات نهایی
 
 ---
 
