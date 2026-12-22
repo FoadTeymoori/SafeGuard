@@ -14,8 +14,8 @@ pinMode( 4, OUTPUT); //قرمز
 pinMode(14 , OUTPUT); //بازر
 pinMode(16 , OUTPUT); //لامپ
 pinMode(17 , INPUT); //گاز
-digitalWrite(18 , INPUT); //اتش
-digitalWrite(19 , INPUT); //زلزله
+pinMode(18 , INPUT); //اتش
+pinMode(19 , INPUT); //زلزله
 
 digitalWrite( 3 , HIGH);
 digitalWrite( 16 , HIGH);
