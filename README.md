@@ -113,7 +113,7 @@ flowchart TD
 | سنسور لرزش / زلزله | DO | D19 |
 | OLED | SDA | SDA |
 | OLED | SCL | SCL |
-| OLED | VCC | مطابق مشخصات ماژول |
+| OLED | VCC | V5 |
 | OLED | GND | GND |
 
 <br><br>
