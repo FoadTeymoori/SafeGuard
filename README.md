@@ -68,8 +68,9 @@
 ### 📷 نمونه فیزیکی SafeGuard
 
 <p align="center">
-  <img width="95%" alt="نمونه فیزیکی پروژه SafeGuard" src="https://github.com/user-attachments/assets/2cbc99f7-b476-4068-a2bf-30889b3b976f">
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c5897427-6066-46a4-96fd-bbe516e9ef6a" />
 </p>
+
 
 ---
 
